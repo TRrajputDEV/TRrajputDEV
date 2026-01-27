@@ -22,7 +22,7 @@
 ```javascript
 const tushar = {
     pronouns: "He/Him",
-    location: "India 🇮🇳",
+    location: "India",
     role: "Full Stack Developer",
     currentlyLearning: ["System Design", "Advanced DSA", "Cloud Architecture"],
     workingOn: "Building scalable web applications",
@@ -119,7 +119,7 @@ const tushar = {
 
 ### Coding Streak & Activity
 - 🔥 **Current Streak:** Solving DSA problems daily
-- 📊 **LeetCode Problems:** 150+ solved and counting
+- 📊 **LeetCode Problems:** 400+ solved and counting
 - 🎯 **Focus Areas:** Dynamic Programming, Trees, Graphs
 - 🏆 **Contest Rating:** Actively participating in weekly contests
 
@@ -153,7 +153,7 @@ const tushar = {
 
 <div align="center">
 
-### 🔥 2025 Objectives
+### 🔥 2026 Objectives
 - 🎯 **Master System Design** - Building scalable architectures
 - 📚 **Advanced DSA** - Competitive programming focus  
 - ☁️ **Cloud Technologies** - AWS/Azure certification
