@@ -2,7 +2,7 @@
 
 # Tushar Tanwar
 
-**Software Engineer · Backend, Infrastructure & Full Stack**
+**Software Engineer · Full Stack, Backend & Infrastructure**
 
 Building isolated execution environments and reliable full-stack applications.
 
@@ -16,7 +16,7 @@ Building isolated execution environments and reliable full-stack applications.
 
 ## About
 
-I'm a Computer Science engineer focused on backend development, cloud infrastructure and systems engineering.
+I'm a Computer Science engineer focused on full-stack development, backend systems and cloud infrastructure.
 
 I currently work on secure, multi-tenant execution environments, with an emphasis on isolation, orchestration, persistence and distributed workloads. I like understanding how systems behave under the hood, why they fail and how to make them more reliable.
 
@@ -28,33 +28,19 @@ I currently work on secure, multi-tenant execution environments, with an emphasi
 
 ## Featured Project
 
-### Cloud Coding Lab Infrastructure
+### Cloud Coding Lab Platform
 
-A multi-tenant, browser-based coding platform that provides isolated Linux workspaces for Data Analytics, Data Science and Full Stack development. The architecture separates a control plane, a data-plane gateway and per-host workload agents.
+A multi-tenant, browser-based coding-lab platform for Data Analytics, Data Science and Full Stack cohorts. Users launch an isolated Linux workspace in one click, work in a full web IDE, then hibernate and resume their sessions. I built the whole product: user-facing apps, browser IDE, backend services and sandbox layer.
 
-| Area | Implementation |
-|:--|:--|
-| **Isolation** | gVisor sandboxes, hardened container configurations, resource limits, network egress isolation |
-| **Scheduling** | Automated provisioning, pre-warmed workload pools, utilization-aware host placement |
-| **Persistence** | Workspace hibernation and checkpointing backed by object storage |
-| **State** | Atomic lifecycle transitions in PostgreSQL, coordination through Redis |
-| **Security** | Secure session access and brokered AI credentials |
-| **Workspace** | Browser IDE with editor, terminal, notebooks and live preview |
+**What it does**
 
-**Load test: 50 concurrent users**
+- **User portal:** Authentication, lab provisioning by compute tier, session history and hibernate/resume.
+- **Browser IDE:** File explorer, global search, editor, terminal, notebook execution with live plots, dataset browser and web app preview.
+- **Admin console:** Live host capacity, node draining, session inspection and lifecycle management.
+- **AI access:** Users bring their own LLM provider keys, which are brokered outside the sandbox.
 
-| Metric | Result |
-|:--|--:|
-| Successful provisioning | 50 / 50 |
-| Distribution across two hosts | 25 + 25 |
-| Concurrent executions | 50 / 50 |
-| Execution completion time | 9.02 s |
-| Successful snapshot uploads | 50 / 50 |
-| Snapshot latency (p95) | 1.21 s |
 
-<sub>Measured on a defined multi-node topology and workload.</sub>
-
-`TypeScript` `Node.js` `Fastify` `React` `PostgreSQL` `Redis` `Docker` `gVisor` `Caddy` `S3`
+`TypeScript` `Node.js` `Fastify` `React` `Vite` `Tailwind CSS` `PostgreSQL` `Redis` `Docker` `gVisor` `Caddy` `S3`
 
 ---
 
