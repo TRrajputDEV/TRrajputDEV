@@ -1,181 +1,97 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=0,2,2,5,30&height=300&section=header&text=Tushar%20Tanwar&fontSize=90&fontAlignY=38&animation=twinkling&desc=Full%20Stack%20Developer%20|%20Problem%20Solver%20|%20Open%20Source%20Enthusiast&descAlignY=51&descAlign=62" />
-</div>
 
-<div align="center">
-   
-  
-  <p>
-    <img src="https://komarev.com/ghpvc/?username=TRrajputDev&label=Profile%20Views&color=brightgreen&style=flat-square" alt="Profile Views" />
-    <img src="https://img.shields.io/github/followers/TRrajputDev?label=Followers&style=flat-square&color=blue" alt="GitHub Followers" />
-    <img src="https://img.shields.io/github/stars/TRrajputDev?label=Stars&style=flat-square&color=yellow" alt="GitHub Stars" />
-  </p>
-   
-</div>
+# Tushar Tanwar
 
----
+**Software Engineer · Backend, Infrastructure & Full Stack**
 
-## 🚀 About Me
+Building isolated execution environments and reliable full-stack applications.
 
-<!-- <img align="right" alt="Coding" width="275" height ="325" src="https://cdn.dribbble.com/users/1162077/screenshots/3848914/programmer.gif"> -->
-
-```javascript
-const tushar = {
-    pronouns: "He/Him",
-    location: "India",
-    role: "Full Stack Developer",
-    currentlyLearning: ["System Design", "Advanced DSA", "Cloud Architecture"],
-    workingOn: "Building scalable web applications",
-    askMeAbout: ["Web Development", "DSA", "System Design", "Open Source"],
-    technologies: {
-        languages: ["C++", "Python", "JavaScript", "Java", "TypeScript"],
-        frontend: ["React.js", "Next.js", "TailwindCSS", "HTML5", "CSS3"],
-        backend: ["Node.js", "Express.js", "MongoDB", "MySQL"],
-        tools: ["Git", "Docker", "Linux", "VS Code"]
-    },
-    funFact: "My cat reviews my code (and sometimes approves it) 🐱‍💻"
-};
-```
-
-<br clear="right"/>
-
----
-
-## 🛠️ Technology Stack
-
-<div align="center">
-
-### Languages
-<p>
-  <img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" />
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
-  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" />
-  <img src="https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white" />
-  <img src="https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white" />
-</p>
-
-### Frontend Technologies
-<p>
-  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" />
-  <img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white" />
-  <img src="https://img.shields.io/badge/TailwindCSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white" />
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" />
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" />
-</p>
-
-### Backend & Database
-<p>
-  <img src="https://img.shields.io/badge/Node.js-43853D?style=for-the-badge&logo=node.js&logoColor=white" />
-  <img src="https://img.shields.io/badge/Express.js-404D59?style=for-the-badge&logo=express&logoColor=white" />
-  <img src="https://img.shields.io/badge/MongoDB-4EA94B?style=for-the-badge&logo=mongodb&logoColor=white" />
-  <img src="https://img.shields.io/badge/MySQL-005C84?style=for-the-badge&logo=mysql&logoColor=white" />
-</p>
-
-### Tools & Technologies
-<p>
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
-  <img src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white" />
-  <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" />
-  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" />
-  <img src="https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white" />
-</p>
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/TRrajputDev)
+[![LeetCode](https://img.shields.io/badge/LeetCode-FFA116?style=flat-square&logo=leetcode&logoColor=black)](https://leetcode.com/TusharTanwar)
+[![Email](https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:tushartanwar183@gmail.com)
 
 </div>
 
 ---
 
-## 📊 GitHub Statistics
+## About
 
-<div align="center" >
-  <img height="180em" src="[https://github-readme-stats.vercel.app/api?username=TRrajputDev&show_icons=true&theme=radical&include_all_commits=true&count_private=true&hide_border=true](https://github-readme-stats.vercel.app/api?username=TRrajputDev&show_icons=true&theme=radical&include_all_commits=true&count_private=true&hide_border=true)"/>
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=TRrajputDev&layout=compact&langs_count=8&theme=radical&hide_border=true"/>
-</div>
+I'm a Computer Science engineer focused on backend development, cloud infrastructure and systems engineering.
 
-<div align="center">
-  <img src="https://streak-stats.demolab.com/?user=TRrajputDev&theme=radical&hide_border=true" />
-</div>
+I currently work on secure, multi-tenant execution environments, with an emphasis on isolation, orchestration, persistence and distributed workloads. I like understanding how systems behave under the hood, why they fail and how to make them more reliable.
 
-<div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=TRrajputDev&theme=redical&hide_border=true&custom_title=Contribution%20Graph" />
-</div>
+- **Focus:** Backend systems, container isolation, cloud architecture
+- **Problem solving:** 450+ LeetCode problems solved
+- **Daily driver:** Fedora Linux
 
 ---
 
-## 🏆 GitHub Achievements
+## Featured Project
 
-<div align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=TRrajputDev&theme=radical&no-frame=true&no-bg=false&margin-w=4" />
-</div>
+### Cloud Coding Lab Infrastructure
 
----
+A multi-tenant, browser-based coding platform that provides isolated Linux workspaces for Data Analytics, Data Science and Full Stack development. The architecture separates a control plane, a data-plane gateway and per-host workload agents.
 
-## 📈 Coding Statistics
+| Area | Implementation |
+|:--|:--|
+| **Isolation** | gVisor sandboxes, hardened container configurations, resource limits, network egress isolation |
+| **Scheduling** | Automated provisioning, pre-warmed workload pools, utilization-aware host placement |
+| **Persistence** | Workspace hibernation and checkpointing backed by object storage |
+| **State** | Atomic lifecycle transitions in PostgreSQL, coordination through Redis |
+| **Security** | Secure session access and brokered AI credentials |
+| **Workspace** | Browser IDE with editor, terminal, notebooks and live preview |
 
-<div align="center">
-  
-### LeetCode Progress
-<img src="https://leetcard.jacoblin.cool/TusharTanwar?theme=dark&font=Karma&ext=heatmap" />
+**Load test: 50 concurrent users**
 
-### Coding Streak & Activity
-- 🔥 **Current Streak:** Solving DSA problems daily
-- 📊 **LeetCode Problems:** 400+ solved and counting
-- 🎯 **Focus Areas:** Dynamic Programming, Trees, Graphs
-- 🏆 **Contest Rating:** Actively participating in weekly contests
+| Metric | Result |
+|:--|--:|
+| Successful provisioning | 50 / 50 |
+| Distribution across two hosts | 25 + 25 |
+| Concurrent executions | 50 / 50 |
+| Execution completion time | 9.02 s |
+| Successful snapshot uploads | 50 / 50 |
+| Snapshot latency (p95) | 1.21 s |
 
-</div>
+<sub>Measured on a defined multi-node topology and workload.</sub>
 
----
-
-## 🚀 Featured Projects
-
-<div align="center">
-
-<a href="https://github.com/TRrajputDev/narrativ">
-  <img align="center" src="https://github-readme-stats.vercel.app/api/pin/?username=TRrajputDev&repo=narrativ&theme=radical&hide_border=true" />
-</a>
-
-
-<a href="https://github.com/TRrajputDev/snow-ai">
-  <img align="center" src="https://github-readme-stats.vercel.app/api/pin/?username=TRrajputDev&repo=snow-ai&theme=radical&hide_border=true" />
-</a>
-
-<a href="https://github.com/TRrajputDev/ShopCRM">
-  <img align="center" src="https://github-readme-stats.vercel.app/api/pin/?username=TRrajputDev&repo=ShopCRM&theme=radical&hide_border=true" />
-</a>
-
-</div>
-
-<br />
----
-
-## 🎯 Current Goals & Learning
-
-<div align="center">
-
-### 🔥 2026 Objectives
-- 🎯 **Master System Design** - Building scalable architectures
-- 📚 **Advanced DSA** - Competitive programming focus  
-- ☁️ **Cloud Technologies** - AWS/Azure certification
-- 🤝 **Open Source** - Contributing to major projects
-- 🚀 **Full Stack Mastery** - MERN/MEAN stack expertise
-
-</div>
+`TypeScript` `Node.js` `Fastify` `React` `PostgreSQL` `Redis` `Docker` `gVisor` `Caddy` `S3`
 
 ---
 
-## 🤝 Connect With Me
+## Other Projects
+
+| Project | Description | Stack |
+|:--|:--|:--|
+| **Pixels** | Video-sharing platform covering content upload, media delivery and playback | MongoDB, Express, React, Node.js, Cloudinary |
+| **Penspace** | Collaborative whiteboard with real-time canvas sync and AI-powered features | React, Node.js, Express, MongoDB, Socket.io, Gemini API |
+
+---
+
+## Tech Stack
+
+**Languages**<br/>
+<img src="https://skillicons.dev/icons?i=cpp,ts,js,python,java&theme=dark" alt="C++, TypeScript, JavaScript, Python, Java" />
+
+**Frameworks & Tools**<br/>
+<img src="https://skillicons.dev/icons?i=react,nextjs,nodejs,express,fastify,vite,tailwind&theme=dark" alt="React, Next.js, Node.js, Express, Fastify, Vite, Tailwind CSS" />
+
+**Data & Infrastructure**<br/>
+<img src="https://skillicons.dev/icons?i=postgres,mongodb,mysql,redis,docker,kubernetes,aws&theme=dark" alt="PostgreSQL, MongoDB, MySQL, Redis, Docker, Kubernetes, AWS" />
+
+**Systems & DevOps**<br/>
+<img src="https://skillicons.dev/icons?i=linux,jenkins,prometheus,nginx&theme=dark" alt="Linux, Jenkins, Prometheus, Nginx" />
+
+**Exploring:** Firecracker · OverlayFS · Distributed Systems · System Design · CI/CD
+
+---
+
+## GitHub Activity
 
 <div align="center">
-  
-[![LeetCode](https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/TusharTanwar)
-[![GitHub](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/TRrajputDev)
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:tushartanwar183@gmail.com)
 
-</div>
+<img width="90%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=TRrajputDev&theme=github_dark" alt="GitHub contribution overview" />
 
-
-<div align="center">
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=200&section=footer" />
+<img width="44%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=TRrajputDev&theme=github_dark" alt="GitHub statistics" />
+<img width="44%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=TRrajputDev&theme=github_dark" alt="Repositories per language" />
 
 </div>
